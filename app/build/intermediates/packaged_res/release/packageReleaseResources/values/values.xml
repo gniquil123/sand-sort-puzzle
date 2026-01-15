@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#FFD700</color>
+    <color name="primary">#1A237E</color>
+    <color name="primary_dark">#0D1442</color>
+    <string name="app_name">Sand Sort Puzzle</string>
+    <style name="Theme.SandSortPuzzle" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:navigationBarColor">@color/primary_dark</item>
+    </style>
+</resources>
